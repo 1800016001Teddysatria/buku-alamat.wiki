@@ -12,3 +12,10 @@ Berikut Langkah-Langkah Membuat Aplikasi Buku Alamat Menggunakan Angular dan Cod
 ![image](https://user-images.githubusercontent.com/62327341/79771087-7dd9ae00-8358-11ea-93a6-9ffcf5eafdff.png)
 6. dan kita beri CSS di app.component.css.
 ![image](https://user-images.githubusercontent.com/62327341/79771208-aa8dc580-8358-11ea-9810-c5997780903c.png)
+7. Selanjutnya kita membuat desain/commponent baru yang bernama dialog tambah alamat, kita gunakan perintah ng generate component tambah-alamat, pasikan sudah masuk dalam folder buku-alamat.
+![04](https://user-images.githubusercontent.com/62327341/79772158-f2f9b300-8359-11ea-8e97-0a908ea252a9.png)
+8. selanjutnya kita lihat app.component.ts pastikan tambah alamat component sudah teimport seperti ini
+![image](https://user-images.githubusercontent.com/62327341/79772608-79ae9000-835a-11ea-852e-045b2e1df212.png)
+9. Buat komponen detail-alamat. Caranya sama seperti membuat komponen tambah-alamat dengan perintah ng generate component detail-alamat.
+![image](https://user-images.githubusercontent.com/62327341/79772750-a793d480-835a-11ea-8f42-c1fc00304ea5.png)
+10. 
