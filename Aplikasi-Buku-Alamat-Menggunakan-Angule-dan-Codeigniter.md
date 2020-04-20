@@ -54,6 +54,13 @@ Sekrang kita akan membuat Dialog Edit Data ya ok.
 9. Langkah selanjutnya adala pada folder rest-api/application/config/database.php isikan buku_alamat (nama database yang telah kita buat) pada atribut database. 
 ![image](https://user-images.githubusercontent.com/62327341/79777201-1c6a0d00-8361-11ea-85a7-f019becbcd90.png)
 10. Pada api.service.ts tambahkan kode menjadi seperti berikut.
+![image](https://user-images.githubusercontent.com/62327341/79777377-5a673100-8361-11ea-88d9-78637192e7ad.png)
+11. Ubah fungsi getData() pada file app.component.ts menjadi seperti berikut.
+![image](https://user-images.githubusercontent.com/62327341/79777541-98645500-8361-11ea-9626-bf6c13c97747.png)
+12. Periksa apakah data alamat yang disediakan oleh API Codeigniter telah tersedia dengan membuat console network pada browser lihat pada data
+![image](https://user-images.githubusercontent.com/62327341/79777654-c3e73f80-8361-11ea-801c-f543e0ed0f40.png)
+
+
 
 
 
