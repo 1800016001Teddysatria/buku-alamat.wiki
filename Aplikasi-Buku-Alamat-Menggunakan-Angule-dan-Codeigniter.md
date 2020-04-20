@@ -59,10 +59,44 @@ Sekrang kita akan membuat Dialog Edit Data ya ok.
 ![image](https://user-images.githubusercontent.com/62327341/79777541-98645500-8361-11ea-9626-bf6c13c97747.png)
 12. Periksa apakah data alamat yang disediakan oleh API Codeigniter telah tersedia dengan membuat console network pada browser lihat pada data
 ![image](https://user-images.githubusercontent.com/62327341/79777654-c3e73f80-8361-11ea-801c-f543e0ed0f40.png)
+13. Ubah app.component.html menjadi seperti berikut.
+![image](https://user-images.githubusercontent.com/62327341/79777843-0f015280-8362-11ea-82f4-6befd072ce58.png)
+14. Tambahkan fungsi simpan(data) pada api.service.ts
+![image](https://user-images.githubusercontent.com/62327341/79777912-250f1300-8362-11ea-96fd-84a825187a31.png)
+15. Import dan tambahkan kode pada file tambah-alamat.component.ts
+![image](https://user-images.githubusercontent.com/62327341/79777993-4112b480-8362-11ea-92f8-976ac8f6d907.png)
+16. Import dan tambahkan kode pada file tambah-alamat.component.ts
+![image](https://user-images.githubusercontent.com/62327341/79778037-55ef4800-8362-11ea-9677-58a452fbd034.png)
+17. Modifikasi tambah-alamat.component.html menjadi seperti berikut.
+![image](https://user-images.githubusercontent.com/62327341/79778104-6dc6cc00-8362-11ea-890c-c6f4ecb34089.png)
+18. Import dan modifikasi file menjadi seperti berikut.
+![image](https://user-images.githubusercontent.com/62327341/79778168-88994080-8362-11ea-8f9c-e7a73b4519a9.png)
+19. Pada app.component.ts ubah fungsi buatAlamat(). This.dialogRef.close(true); ubah menjadi this.getData();
+![image](https://user-images.githubusercontent.com/62327341/79778240-a4044b80-8362-11ea-8874-eb2d0b70317c.png)
+20. Modifikasi file app.component.html untuk manampilkan detail data yang tersimpan.
+![image](https://user-images.githubusercontent.com/62327341/79778342-cac28200-8362-11ea-8608-96a5b6305d68.png)
+21. Tambahkan kode data:item pada fungsi detailAlamat(item) di file app.component.ts
+![image](https://user-images.githubusercontent.com/62327341/79778405-e2016f80-8362-11ea-8e90-55f15e4ff008.png)
+22. Pada detail-alamat.component.ts  tambahkan kode menjadi seperti berikut
+![image](https://user-images.githubusercontent.com/62327341/79778464-f7769980-8362-11ea-943a-42fd8e8d8685.png)
+23. Tambahkan kode pada detail-alamat.component.html menjadi seperti berikut
+![image](https://user-images.githubusercontent.com/62327341/79778529-0b220000-8363-11ea-8ef5-01975c150991.png)
+24. Tambahkan fungsi editAlamat(data) pada app.component.ts menjadi seperti berikut.
+![image](https://user-images.githubusercontent.com/62327341/79778570-21c85700-8363-11ea-8cb0-9c3bcd8ba7b6.png)
+25. Modifikasi tambah-alamat.component.ts menjadi seperti berikut.
+![image](https://user-images.githubusercontent.com/62327341/79778688-5d632100-8363-11ea-951b-6ce544dd0089.png)
+26. Tambahkan kode pada fungsi buatAlamat() pada app.component.ts menjadi seperti berikut.
+![image](https://user-images.githubusercontent.com/62327341/79778773-7c61b300-8363-11ea-85e6-65b615d2e850.png)
+27.  Tambahkan kode pada app.component.ts seperti berikut. 
+![image](https://user-images.githubusercontent.com/62327341/79778832-926f7380-8363-11ea-8219-9c5491a48bc2.png)
+28. Pastikan pada button delete telah ditambah parameter id.
+![image](https://user-images.githubusercontent.com/62327341/79778881-a4e9ad00-8363-11ea-945f-b117eea19b53.png)
+29. Pada api.service.ts tambahkan fungsi seperti gambar berikut.
+![image](https://user-images.githubusercontent.com/62327341/79778959-c2b71200-8363-11ea-9712-106d1cc0942a.png)
+30. Langkah terakhir adalah mendistribusikan aplikasi ke website. Jalankan perintah ng build –base-href ./ pada cmd . kemudian pindahkan folder dist/buku-alamat ke dalam folder htdocs di xampp. Pastikan nama folder adalah buku-alamat. 
+![image](https://user-images.githubusercontent.com/62327341/79779018-d5c9e200-8363-11ea-9358-220856674d20.png)
+31. Kemudian buka pada browser anda localhost/buku-alamat.
+![image](https://user-images.githubusercontent.com/62327341/79779101-fd20af00-8363-11ea-9fad-d7006d32af50.png)
 
 
-
-
-
-
-
+                                             ### SEKIAN DAN TERIMAKASIH
