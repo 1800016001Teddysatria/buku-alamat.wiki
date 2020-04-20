@@ -38,6 +38,7 @@ Berikut Langkah-Langkah Membuat Aplikasi Buku Alamat Menggunakan Angular dan Cod
 Sekrang kita akan membuat Dialog Edit Data ya ok.
 1. Untuk membuat dialog edit data Membutuhkan tersedianya server untuk penyimpanan data. Untuk menghubungkan antara aplikasi angular dengan server kita akan menggunakan PHP. Sebagai media perantaranya kita menggunakan API. Jangan lupa untuk mengaktifkan xampp. Langkah pertama adalah install Codeigniter(framework php) setelah terdownload taruh folder pada htdocs xampp. 
 2. Setelah itu agar aplikasi angular dapat terhubung dengan API Codeigniter pasang modul HTTP
+pada app.module.ts
 ![image](https://user-images.githubusercontent.com/62327341/79776090-66ea8a00-835f-11ea-9a42-4de558588f91.png)
 3. Lalu pada cmd ketikkan perintah ng g service api untuk membuat api.service.ts
 ![image](https://user-images.githubusercontent.com/62327341/79776166-85e91c00-835f-11ea-95f5-91ba79888335.png)
