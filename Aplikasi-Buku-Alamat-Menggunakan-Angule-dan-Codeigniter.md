@@ -24,4 +24,38 @@ Berikut Langkah-Langkah Membuat Aplikasi Buku Alamat Menggunakan Angular dan Cod
 ![image](https://user-images.githubusercontent.com/62327341/79773475-b4fd8e80-835b-11ea-8d9d-ccf187bf52b7.png)
 12. Kita Import komponen detail-alamat pada app.component.ts dan tambahkan fungsi detailAlamat() seperti gambar dibawah ok.
 ![image](https://user-images.githubusercontent.com/62327341/79773574-d2caf380-835b-11ea-92c8-d82309210958.png)
+13. Pada app.component.html tambahkan kode untuk memanggil fungsi detailAlamat() di list-menu.
+![image](https://user-images.githubusercontent.com/62327341/79773768-10c81780-835c-11ea-981e-4ef072adb27b.png)
+14. Selanjutnya kita Buat komponen baru yaitu dialog-konfirmasi dengan perintah ng g c dialog-konfirmasi (ini adalah shortcut sebagai tanda hasilnya berhasil).
+![image](https://user-images.githubusercontent.com/62327341/79773964-55ec4980-835c-11ea-9c85-b51ba3732c66.png)
+15. Masukkan DialogKonfirmasiComponent pada atribut entryComponents pada file app.module.ts
+![image](https://user-images.githubusercontent.com/62327341/79774091-892ed880-835c-11ea-81bc-5fb251dc8691.png)
+16. lalu kita tambahkan fungsi konfirmasiHapus() pada app.component.ts dan jangan lupa import komponen DialogKonfirmasiComponent.
+![image](https://user-images.githubusercontent.com/62327341/79774212-b4192c80-835c-11ea-99d5-f379cdef6e92.png)
+17. Kita tambahkan kode pada file dialog-konfirmasi.component.html menjadi seperti ini ok.
+![image](https://user-images.githubusercontent.com/62327341/79774354-e3c83480-835c-11ea-9497-236a910d3fd9.png)
+
+Sekrang kita akan membuat Dialog Edit Data ya ok.
+1. Untuk membuat dialog edit data Membutuhkan tersedianya server untuk penyimpanan data. Untuk menghubungkan antara aplikasi angular dengan server kita akan menggunakan PHP. Sebagai media perantaranya kita menggunakan API. Jangan lupa untuk mengaktifkan xampp. Langkah pertama adalah install Codeigniter(framework php) setelah terdownload taruh folder pada htdocs xampp. 
+2. Setelah itu agar aplikasi angular dapat terhubung dengan API Codeigniter pasang modul HTTP pada app.module.ts
+![image](https://user-images.githubusercontent.com/62327341/79776090-66ea8a00-835f-11ea-9a42-4de558588f91.png)
+3. Lalu pada cmd ketikkan perintah ng g service api untuk membuat api.service.ts
+![image](https://user-images.githubusercontent.com/62327341/79776166-85e91c00-835f-11ea-95f5-91ba79888335.png)
+4. Pada file api.service.ts ketikkan kode seperti berikut
+![image](https://user-images.githubusercontent.com/62327341/79776214-9dc0a000-835f-11ea-8be2-0f84e34597a4.png)
+5. Untuk memanggil data pada server tambahkan kode pada file app.component.ts
+![image](https://user-images.githubusercontent.com/62327341/79776257-add87f80-835f-11ea-88db-8df2c0a56c6d.png)
+6. Nyalakan apache dan mysql pada xampp. Buka localhost pada browser. Buka console pada network status. Jika statusnya “OK” seperti gambar dibawah maka permintaan data dari aplikasi angular sudah berjalandan memperoleh respon dari server. 
+![image](https://user-images.githubusercontent.com/62327341/79776341-cf396b80-835f-11ea-8370-3c6ee878ffe6.png)
+7. Kemudian buat database dengan nama buku_alamat di sini saya menggunakan mySQL langsung saja kita buat dengan nama table alamat sebagai berikut.
+![04](https://user-images.githubusercontent.com/62327341/79776693-4bcc4a00-8360-11ea-87e0-8e0dbb4c4118.png)
+8. Lalu kita isi tabel database seperti contoh di bawah ini.
+![04](https://user-images.githubusercontent.com/62327341/79777097-f04e8c00-8360-11ea-98a2-fa56c78081d8.png)
+9. Langkah selanjutnya adala pada folder rest-api/application/config/database.php isikan buku_alamat (nama database yang telah kita buat) pada atribut database. 
+![image](https://user-images.githubusercontent.com/62327341/79777201-1c6a0d00-8361-11ea-85a7-f019becbcd90.png)
+10. Pada api.service.ts tambahkan kode menjadi seperti berikut.
+
+
+
+
 
